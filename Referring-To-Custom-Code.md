@@ -269,47 +269,47 @@ set your keys there, instead of using a personal `~/.respawnrc` file.
 Here is a flowchart to summarize:
 
 
-                       +---------------------------------+
-                       |                                 |
-                       |    Is the override meant for    |
-                   +---+  your user or multiple people?  +-------+
-                   |   |                                 |       |
-                   |   +---------------------------------+       |
-                   +                                             +
+						+---------------------------------+
+						|                                 |
+						|    Is the override meant for    |
+					+---+  your user or multiple people?  +-------+
+					|   |                                 |       |
+					|   +---------------------------------+       |
+					+                                             +
 
-                Just me                                   Multiple people
+					Just me                                   Multiple people
 
-                   +                                             +
-                   |                                             |
-                   |                                             |
-                   |                                             |
-   +---------------+--------------+              +---------------+----------------+
-   |                              |              |                                |
-   |  Is the override temporary?  |              |  Do you need to make multiple  |
-   |                              |              |        override variants?      |
-   +--+------------------------+--+              |                                |
-      |                        |                 +--+--------------------------+--+
-      |                        |                    |                          |
-      +                        +                    +                          +
+					+                                             +
+					|                                             |
+					|                                             |
+					|                                             |
+	+---------------+--------------+              +---------------+----------------+
+	|                              |              |                                |
+	|  Is the override temporary?  |              |  Do you need to make multiple  |
+	|                              |              |        override variants?      |
+	+--+------------------------+--+              |                                |
+		|                        |                 +--+--------------------------+--+
+		|                        |                    |                          |
+		+                        +                    +                          +
 
-      No                      Yes                   No                        Yes
+		No                      Yes                   No                        Yes
 
-      +                        +                    +                          +
-      |                        |                    |                          |
-      |                        |                    |                          |
-      |                        |                    |                          |
-      |                        |                    |                          |
-      |                        |                    |                          |
-+-----+-----+         +--------+-------+            |                    +-----+-----+
-|Use Shotgun|         |Use ~/.respawnrc|            |                    |Use Shotgun|
-+-----------+         +----------------+            |                    +-----------+
-                                                    |
-                                                    |
-                                                    |
-                                                    |
-                                       +------------+---------------+
-                                       |Use Configuration .respawnrc|
-                                       +----------------------------+
+		+                        +                    +                          +
+		|                        |                    |                          |
+		|                        |                    |                          |
+		|                        |                    |                          |
+		|                        |                    |                          |
+		|                        |                    |                          |
+	+-----+-----+         +--------+-------+            |                    +-----+-----+
+	|Use Shotgun|         |Use ~/.respawnrc|            |                    |Use Shotgun|
+	+-----------+         +----------------+            |                    +-----------+
+														|
+														|
+														|
+														|
+										+------------+---------------+
+										|Use Configuration .respawnrc|
+										+----------------------------+
 
 
 ##### Advanced: Descriptors And Respawn Keys
