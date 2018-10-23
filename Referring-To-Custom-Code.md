@@ -64,13 +64,13 @@ and load any version of Nuke, you can import your `my_tool.py`.
 Note:
     The reason why we have to delete installed packages whenever we make
     changes to Rezzurect is because Respawn will only build Rez packages if they
-	are not already installed. When a Rez package is built, Rezzurect gets
-	copied placed into it so that the Rez package can stay self-contained.
+    are not already installed. When a Rez package is built, Rezzurect gets
+    copied placed into it so that the Rez package can stay self-contained.
 
     This is recommended for releasing and distributing packages but it
-	can be a bit frustrating for developers. For temporary changes or development,
-	it's a good idea to remove this feature so you can work quicker.
-	See [Using A Shared Rezzurect Package](TODO URL Here) for details.
+    can be a bit frustrating for developers. For temporary changes or development,
+    it's a good idea to remove this feature so you can work quicker.
+    See [Using A Shared Rezzurect Package](TODO URL Here) for details.
 
 
 Important:
@@ -269,47 +269,47 @@ set your keys there, instead of using a personal `~/.respawnrc` file.
 Here is a flowchart to summarize:
 
 
-						+---------------------------------+
-						|                                 |
-						|    Is the override meant for    |
-					+---+  your user or multiple people?  +-------+
-					|   |                                 |       |
-					|   +---------------------------------+       |
-					+                                             +
+                        +---------------------------------+
+                        |                                 |
+                        |    Is the override meant for    |
+                    +---+  your user or multiple people?  +-------+
+                    |   |                                 |       |
+                    |   +---------------------------------+       |
+                    +                                             +
 
-					Just me                                   Multiple people
+                    Just me                                   Multiple people
 
-					+                                             +
-					|                                             |
-					|                                             |
-					|                                             |
-	+---------------+--------------+              +---------------+----------------+
-	|                              |              |                                |
-	|  Is the override temporary?  |              |  Do you need to make multiple  |
-	|                              |              |        override variants?      |
-	+--+------------------------+--+              |                                |
-		|                        |                 +--+--------------------------+--+
-		|                        |                    |                          |
-		+                        +                    +                          +
+                    +                                             +
+                    |                                             |
+                    |                                             |
+                    |                                             |
+    +---------------+--------------+              +---------------+----------------+
+    |                              |              |                                |
+    |  Is the override temporary?  |              |  Do you need to make multiple  |
+    |                              |              |        override variants?      |
+    +--+------------------------+--+              |                                |
+        |                        |                 +--+--------------------------+--+
+        |                        |                    |                          |
+        +                        +                    +                          +
 
-		No                      Yes                   No                        Yes
+        No                      Yes                   No                        Yes
 
-		+                        +                    +                          +
-		|                        |                    |                          |
-		|                        |                    |                          |
-		|                        |                    |                          |
-		|                        |                    |                          |
-		|                        |                    |                          |
-	+-----+-----+         +--------+-------+            |                    +-----+-----+
-	|Use Shotgun|         |Use ~/.respawnrc|            |                    |Use Shotgun|
-	+-----------+         +----------------+            |                    +-----------+
-														|
-														|
-														|
-														|
-										+------------+---------------+
-										|Use Configuration .respawnrc|
-										+----------------------------+
+        +                        +                    +                          +
+        |                        |                    |                          |
+        |                        |                    |                          |
+        |                        |                    |                          |
+        |                        |                    |                          |
+        |                        |                    |                          |
+    +-----+-----+         +--------+-------+            |                    +-----+-----+
+    |Use Shotgun|         |Use ~/.respawnrc|            |                    |Use Shotgun|
+    +-----------+         +----------------+            |                    +-----------+
+                                                        |
+                                                        |
+                                                        |
+                                                        |
+                                        +------------+---------------+
+                                        |Use Configuration .respawnrc|
+                                        +----------------------------+
 
 
 ##### Advanced: Descriptors And Respawn Keys
