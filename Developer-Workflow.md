@@ -62,8 +62,11 @@ When you're done writing a Rez package, you're probably going to want Rez to
 build that package on a network location where others can access and use it.
 
 Rez has a lot of documentation already on how to do this so I'll drop links here:
+
 [Commandline Tool](https://github.com/nerdvegas/rez/wiki/Configuring-Rez#commandline-tool)
+
 [release packages path](https://github.com/nerdvegas/rez/wiki/Configuring-Rez#release_packages_path)
+
 [packages path](https://github.com/nerdvegas/rez/wiki/Configuring-Rez#packages_path)
 
 The above links should have given you a grasp on what the `~/.rezconfig` is and how Rez uses it.
