@@ -84,8 +84,8 @@ but Respawn still isn't ready for deployment. Add the same `release_packages_pat
 `{tk-config-default2-respawn}/.rezconfig`.
 
 By adding the same path to Respawn as your user, you have "synced" your personal user to
-the Configuration. Any time you deploy from the command-line now, Respawn will immediately 
-pick up those changes.
+the Configuration. Any time you deploy from the command-line now, this Respawn Configuration 
+will immediately pick up those changes and use them.
 
 You may be wondering why Respawn has its own `.rezconfig` file. If so, head to 
 [Customizing Deployment](TODO URL HERE) to learn more advances uses of this.
