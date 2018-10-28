@@ -92,6 +92,3 @@ You may be wondering why Respawn has its own `.rezconfig` file. If so, head to
 
 Finally, once you have written a package and want to to deploy it, head over to the
 [Releasing Packages](TODO: URL HERE) page to learn how.
-
-
-# Use Rez with standalone tools
