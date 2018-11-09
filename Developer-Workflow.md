@@ -29,8 +29,7 @@ make changes to their production tools without it affecting artists.
 ### Making A Local Staging Area
 One of the first things that a developer would want to do when starting with
 Respawn is to know how to clone it and experiment without affecting production.
-This is called your "staging area". This section will go over how to do that 
-and also a few ways that Respawn can be integrated into existing pipelines.
+This is called your "staging area".
 
 First, clone Respawn to somewhere on-disk.
 
@@ -61,7 +60,9 @@ Before we can deploy new Rez packages, we need to tell Respawn where to deploy t
 When you're done writing a Rez package, you're probably going to want Rez to
 build that package on a network location where others can access and use it.
 
-Rez has a lot of documentation already on how to do this so I'll drop links here:
+Rez has a lot of documentation already on how to do this. Most methods revolve around creating
+a `.rezconfig` file, which is a YAML/JSON file used to add custom user settings. Rez has pretty
+good documentation on `.rezconfig` so I'll simply drop some helpful links here:
 
 [Commandline Tool](https://github.com/nerdvegas/rez/wiki/Configuring-Rez#commandline-tool)
 
@@ -70,7 +71,7 @@ Rez has a lot of documentation already on how to do this so I'll drop links here
 [packages path](https://github.com/nerdvegas/rez/wiki/Configuring-Rez#packages_path)
 
 The above links should have given you a grasp on what the `~/.rezconfig` is and how Rez uses it.
-Now, create your own `~/.rezconfig` and add a `release_packages_path` line to it.
+Now create your own `~/.rezconfig` and add a `release_packages_path` line to it.
 
 ```yaml
 release_packages_path: /some/network/location
@@ -78,15 +79,17 @@ release_packages_path: /some/network/location
 
 `.rezconfig` can be YAML or JSON syntax (though YAML is preferred by Rez).
 
-Once this is done, your personal user is set up for deployment. This works for development 
-but Respawn still isn't ready for deployment. Add the same `release_packages_path` line to
+Once this is done, your personal user is set up to deploy packages to `/some/network/location`. 
+The last step is to tell Respawn to look in `/some/network/location` for Rez packages.
 
-`{tk-config-default2-respawn}/.rezconfig`.
+Add the same `release_packages_path` line to the `{tk-config-default2-respawn}/.rezconfig` file.
 
-By adding the same path to Respawn as your user, you have "synced" your personal user to
-the Configuration. Any time you deploy from the command-line now, this Respawn Configuration 
-will immediately pick up those changes and use them.
+Now that `release_packages_path` point to the same location for your Configuration and your user,
+any time to run `rez-release` from the command-line, your Respawn Configurationwill immediately 
+pick up those changes and use them.
 
+
+## What's Next
 You may be wondering why Respawn has its own `.rezconfig` file. If so, head to 
 [Customizing Deployment](TODO URL HERE) to learn more advances uses of this.
 
