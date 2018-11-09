@@ -1,29 +1,30 @@
 ## Adding Code To Respawn
 Say for example, you have a Python module located in `~/my_modules/my_tool.py`
-and you want `my_tool` to become importable in Nuke. The simplest way would be
-to append the path to PYTHONPATH, directly. With Respawn, you can do this using
-Rez's `package.py` file.
+and you want `my_tool` to become importable in Nuke. One easy way that you can do this
+is to add the `~/my_modules` folder to the `nuke` Rez package's `PYTHONPATH`.
 
-```bash
-mkdir ~/my_modules
-touch ~/my_modules/my_tool.py
+### Hard-Coding Directories
+Go to `{respawn_location}/rez_packages/nuke/11.2v3/package.py` and add
+```python
+env.PYTHONPATH.append('~/my_modules')
 ```
 
-Go to `{respawn_location}/rez_packages/nuke/11.2v3/package.py` and add
-`env.PYTHONPATH.append('~/my_modules')` to the "commands" function.
+to the `commands` function.
 
-Re-build the "nuke" packge by removing your `~/packages/nuke` folder
-(Why `~/packages/nuke`? See [Local Package Installs](https://github.com/nerdvegas/rez/wiki/Building-Packages#local-package-installs)),
-opening Shotgun Desktop, and clicking the Nuke icon. Once Nuke is loaded,
-you can now run this Python command in the Script Editor.
+If you're working locally, remove the your local `nuke` folder (usually `~/packages/nuke`)
+and then re-build the package. (Why `~/packages/nuke`? See [Local Package Installs](https://github.com/nerdvegas/rez/wiki/Building-Packages#local-package-installs))
+
+Now just reload Nuke in Shotgun Desktop or from command-line and try to import `my_tool.py`
+in the Nuke script editor:
 
 ```python
 import my_tool
 ```
 
-And that's all there is to it. The rest of this page will go over different
-strategies to make appending environment variables easier but they're by no
-means "required" to start appending paths to your packages immediately.
+And actually all there is to it. The rest of this page will go over different
+strategies to make extending environment variables easier or better designed 
+but just know that, at its core, every strategy boils down to a good old 
+append-to-environment-variable like we did just now.
 
 
 ### Adding To Multiple Package Versions At Once
@@ -34,8 +35,8 @@ There needs to be a simple way to share code across different Rez packages.
 Respawn comes with a Python package called "Rezzurect" which makes this easy.
 
 Rezzurect is a series of Python classes which are shared across Rez
-packages. It's a one stop stop that handles many things, including environment
-variables and aliases.
+packages. It's a one-stop-shop that handles many things, including adding 
+environment variables and aliases.
 
 In our previous example, pretend for a moment we wanted to make `my_tool.py`
 available to all of our Nuke Rez packages across all of supported OSes.
@@ -58,24 +59,26 @@ class CommonNukeSettingAdapter(common_setting.BaseAdapter):
         env.PYTHONPATH.append('~/my_modules')
 ```
 
-Now if you delete the `~/packages/nuke` folder, refresh Shotgun Desktop,
-and load any version of Nuke, you can import your `my_tool.py`.
+Now, delete your old installed `nuke` Rez package (the `~/packages/nuke` folder again), 
+refresh Shotgun Desktop, and load any version of Nuke, you can import your `my_tool.py`.
 
 Note:
     The reason why we have to delete installed packages whenever we make
-    changes to Rezzurect is because Respawn will only build Rez packages if they
-    are not already installed. When a Rez package is built, Rezzurect gets
-    copied placed into it so that the Rez package can stay self-contained.
+    changes to Rezzurect is because Respawn copies Rezzurect directly 
+    into Rez packages whenever that package is built. Normally this is a 
+    great idea because it keeps built Rez packages self-contained.
 
-    This is recommended for releasing and distributing packages but it
+    That said, if you're making a lot of changes to Rezzurect, this "feature"
     can be a bit frustrating for developers. For temporary changes or development,
-    it's a good idea to remove this feature so you can work quicker.
-    See [Using A Shared Rezzurect Package](TODO URL Here) for details.
+    it's a good idea to link to an external copy of Rezzurect. That way you can keep
+    making changes to the external copy of Rezzurect without constantly deleting
+    installed packages. See [Using A Shared Rezzurect Package](TODO URL Here)
+    for details.
 
 
 Important:
-    If you want to set paths in different OSes, repeat the same steps but do it
-    in `nuke_setting_{OSTYPE}.py` instead.
+    If you want to set paths but only for certain OSes, repeat the same steps but 
+    add environment variables to `nuke_setting_{OSTYPE}.py` instead.
     (Example: Add it to `nuke_setting_windows.py` in the
     `WindowsNukeSettingAdapter` class, instead.)
 
@@ -83,7 +86,7 @@ For future reference, all Rez packages that share code will follow the same fold
 So if you're ever in-doubt about where to add aliases and environment
 variables, just look in:
 
-    `{respawn_location}/vendors/rezzurect/adapters/{package}/{package}_setting.py`
+    `{respawn_location}/vendors/rezzurect/adapters/{package}/{package}_setting(_{OSTYPE}).py`
 
 
 ### Referencing Code Within The Respawn Configuration
