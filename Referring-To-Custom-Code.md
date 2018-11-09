@@ -77,7 +77,7 @@ Note:
     for details.
 
 
-_Important:_
+**Important:**
 
     If you want to set paths but only for certain OSes, repeat the same steps but 
     add environment variables to `nuke_setting_{OSTYPE}.py` instead.
