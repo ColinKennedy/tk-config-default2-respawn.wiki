@@ -63,6 +63,7 @@ Now, delete your old installed `nuke` Rez package (the `~/packages/nuke` folder 
 refresh Shotgun Desktop, and load any version of Nuke, you can import your `my_tool.py`.
 
 Note:
+
     The reason why we have to delete installed packages whenever we make
     changes to Rezzurect is because Respawn copies Rezzurect directly 
     into Rez packages whenever that package is built. Normally this is a 
@@ -77,6 +78,7 @@ Note:
 
 
 Important:
+
     If you want to set paths but only for certain OSes, repeat the same steps but 
     add environment variables to `nuke_setting_{OSTYPE}.py` instead.
     (Example: Add it to `nuke_setting_windows.py` in the
