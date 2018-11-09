@@ -161,7 +161,7 @@ Adding and managing keys can be done a number of different ways.
 - [From A ~/.respawnrc File](#From-A-~/.respawnrc-File)
 - [From A {tk-config-default2-respawn}/.respawnrc File](#From-a-{tk-config-default2-respawn}/.respawnrc-File)
 - [From Environment Variables](#From-Environment-Variables)
-- [From Shotgun](#From Shotgun)
+- [From Shotgun](#From-Shotgun)
 
 
 ##### From A ~/.respawnrc File
@@ -200,6 +200,7 @@ Any environment variable matching this pattern will be added as a custom key.
 **Important:**
 
 	`REZZURECT_CUSTOM_KEY_{NAME}` is case-sensitive. For example:
+	`REZZURECT_CUSTOM_KEY_FOOBAR` will define a custom key called `FOOBAR` and 
 	`REZZURECT_CUSTOM_KEY_fooBar` will define a custom key called `fooBar` and 
 	`REZZURECT_CUSTOM_KEY_fooBar` will define another custom key called `FooBar`.
 	
