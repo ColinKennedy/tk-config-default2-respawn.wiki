@@ -280,7 +280,7 @@ Here is a flowchart to summarize:
                     |   +---------------------------------+       |
                     +                                             +
 
-                    Just me                                   Multiple people
+                 Just me                                   Multiple people
 
                     +                                             +
                     |                                             |
@@ -291,25 +291,25 @@ Here is a flowchart to summarize:
     |  Is the override temporary?  |              |  Do you need to make multiple  |
     |                              |              |        override variants?      |
     +--+------------------------+--+              |                                |
-        |                        |                 +--+--------------------------+--+
-        |                        |                    |                          |
-        +                        +                    +                          +
+       |                        |                 +--+--------------------------+--+
+       |                        |                    |                          |
+       +                        +                    +                          +
 
-        No                      Yes                   No                        Yes
+       No                      Yes                   No                        Yes
 
-        +                        +                    +                          +
-        |                        |                    |                          |
-        |                        |                    |                          |
-        |                        |                    |                          |
-        |                        |                    |                          |
-        |                        |                    |                          |
-    +-----+-----+         +--------+-------+            |                    +-----+-----+
-    |Use Shotgun|         |Use ~/.respawnrc|            |                    |Use Shotgun|
-    +-----------+         +----------------+            |                    +-----------+
-                                                        |
-                                                        |
-                                                        |
-                                                        |
+       +                        +                    +                          +
+       |                        |                    |                          |
+       |                        |                    |                          |
+       |                        |                    |                          |
+       |                        |                    |                          |
+       |                        |                    |                          |
+ +-----+-----+         +--------+-------+            |                    +-----+-----+
+ |Use Shotgun|         |Use ~/.respawnrc|            |                    |Use Shotgun|
+ +-----------+         +----------------+            |                    +-----------+
+                                                     |
+                                                     |
+                                                     |
+                                                     |
                                         +------------+---------------+
                                         |Use Configuration .respawnrc|
                                         +----------------------------+
