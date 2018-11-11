@@ -13,11 +13,11 @@ This section and its sub-sections can be seen as a "Getting Started" guide.
 Information that provided here only needs to be configured one time.
 
 The most important thing to understand is that Respawn doesn't know about
-your studio's pipeline. As a developer, you must hook Respawn up so that 
+your studio's pipeline. As a developer, you must hook Respawn up so that
 it can be used at your studio. This section goes over how to make Respawn work
 as quickly as possible so that you can begin adding packages and tools onto it.
-Other sections will go over specifics on how to hook Respawn into your 
-studio's existing tools. See [Adding Code](TODO URL HERE) 
+Other sections will go over specifics on how to hook Respawn into your
+studio's existing tools. See [Adding Code](TODO URL HERE)
 for advanced details on that.
 
 This section will go over how to create a staging area and a release path.
@@ -29,7 +29,7 @@ make changes to their production tools without it affecting artists.
 ### Making A Local Staging Area
 One of the first things that a developer would want to do when starting with
 Respawn is to know how to clone it and experiment without affecting production.
-This is called your "staging area".
+We will call this your "staging area".
 
 First, clone Respawn to somewhere on-disk.
 
@@ -47,11 +47,12 @@ wherever you installed the Configuration into Shotgun's "Descriptor" Field.
 sgtk:descriptor:dev?path=/path/to/where/you/cloned/tk-config-default2-respawn
 ```
 
-Now when you reload Shotgun Desktop with the new "Dev" configuration, you'll be 
-sourcing your cloned Respawn repository. Respawn comes with several Rez packages
-so you will see desktop options of software that may not be installed on your system
-currently. This is normal. In the next few sections, we'll talk about how to control
-which Rez Packages and Software are shown to the user.
+Now when you reload Shotgun Desktop with the new "Dev" configuration, you'll be
+sourcing your cloned Respawn repository. Respawn ships with several Rez packages
+and Shotgun Desktop is set to display those Rez packages in the GUI. When you
+first load Respawn, you may ese software options that are not installed on your
+system currently. This is normal. In the next few sections, we'll talk about
+how to control which Rez Packages and Software are shown to the user.
 
 
 ### Setting A Release Path Area
@@ -60,9 +61,9 @@ Before we can deploy new Rez packages, we need to tell Respawn where to deploy t
 When you're done writing a Rez package, you're probably going to want Rez to
 build that package on a network location where others can access and use it.
 
-Rez has a lot of documentation already on how to do this. Most methods revolve around creating
-a `.rezconfig` file, which is a YAML/JSON file used to add custom user settings. Rez has pretty
-good documentation on `.rezconfig` so I'll simply drop some helpful links here:
+Rez has a lot of documentation already on how to do this. Most methods involve
+creating a `.rezconfig` file, which is a YAML/JSON file used to add custom user
+settings. Here are some helpful links on the different `.rezconfig` options:
 
 [Commandline Tool](https://github.com/nerdvegas/rez/wiki/Configuring-Rez#commandline-tool)
 
@@ -70,8 +71,9 @@ good documentation on `.rezconfig` so I'll simply drop some helpful links here:
 
 [packages path](https://github.com/nerdvegas/rez/wiki/Configuring-Rez#packages_path)
 
-The above links should have given you a grasp on what the `~/.rezconfig` is and how Rez uses it.
-Now create your own `~/.rezconfig` and add a `release_packages_path` line to it.
+The above links should have given you a grasp on what `.rezconfig` is and how
+Rez uses it. Now create your own `~/.rezconfig` and add a `release_packages_path`
+line to it.
 
 ```yaml
 release_packages_path: /some/network/location
@@ -79,19 +81,25 @@ release_packages_path: /some/network/location
 
 `.rezconfig` can be YAML or JSON syntax (though YAML is preferred by Rez).
 
-Once this is done, your personal user is set up to deploy packages to `/some/network/location`. 
-The last step is to tell Respawn to look in `/some/network/location` for Rez packages.
+Once this is done, your personal user is set up to deploy packages to
+`/some/network/location`. The last step is to tell Respawn to look in
+`/some/network/location` for Rez packages.
 
-Add the same `release_packages_path` line to the `{tk-config-default2-respawn}/.rezconfig` file.
+In the `{tk-config-default2-respawn}/.rezconfig` file, add this line:
 
-Now that `release_packages_path` point to the same location for your Configuration and your user,
-any time to run `rez-release` from the command-line, your Respawn Configurationwill immediately 
-pick up those changes and use them.
+```yaml
+packages_path:
+	- /some/network/location
+```
+
+Now that Respawn looks for packages in the same directory that you release them,
+any time you run `rez-release`, your studio's Respawn Configuration will
+will immediately pick up those changes and use them.
 
 
 ## What's Next
-You may be wondering why Respawn has its own `.rezconfig` file. If so, head to 
-[Customizing Deployment](TODO URL HERE) to learn more advances uses of this.
+You may be wondering why Respawn has its own `.rezconfig` file. If so, head to
+[Customizing Deployment](#Customizing-Deployment) to learn more.
 
 Finally, once you have written a package and want to to deploy it, head over to the
-[Releasing Packages](TODO: URL HERE) page to learn how.
+[Releasing Packages](#Releasing-Packages) page to learn how.
