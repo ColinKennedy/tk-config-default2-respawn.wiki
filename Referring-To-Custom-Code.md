@@ -195,6 +195,7 @@ Shotgun Desktop.
 ##### From Environment Variables
 Any environment variable matching this pattern will be added as a custom key.
 
+`REZZURECT_CUSTOM_KEY_XXX` or
 `REZZURECT_CUSTOM_KEY_{NAME}` where `{NAME}` is whatever you want.
 
 **Important:**
