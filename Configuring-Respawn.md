@@ -82,7 +82,7 @@ Configuration's `rez_packages` folder.
 _*Default*_: **/tmp/.rezzurect**, **C:\\TEMP\\.rezzurect**, **C:\\TMP\\.rezzurect**
 
 The directory where Rezzurect sends all of its logs.
-[Linking Code From Respawn](Referring-To Custom-Code#Linking-Code-From-Respawn)
+
 
 #### REZZURECT_CUSTOM_KEY_XXX
 `REZZURECT_CUSTOM_KEY_XXX` lets you define arbitrary strings which you can then
@@ -91,7 +91,7 @@ in its [package.py requires attribute](https://github.com/ColinKennedy/rez_packa
 
 
 Custom keys are very useful for referring to code in and outside of a a Respawn
-Configuration. The [Linking Code From Respawn](Referring-To Custom-Code#Linking-Code-From-Respawn)
+Configuration. The [Linking Code From Respawn](Referring-To-Custom-Code#Linking-Code-From-Respawn)
 page explains how to use these custom keys, in detail.
 
 
