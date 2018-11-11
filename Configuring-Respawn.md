@@ -26,7 +26,7 @@ It's recommended to turn this off unless your studio has open access to online.
 
 
 ### rezzurect_log_path
-_*Default*_: **/tmp/.rezzurect**, **C:\TEMP\.rezzurect**, **C:\TMP\.rezzurect**
+_*Default*_: **/tmp/.rezzurect**, **C:\\TEMP\\.rezzurect**, **C:\\TMP\\.rezzurect**
 
 The directory where Rezzurect sends all of its logs.
 
