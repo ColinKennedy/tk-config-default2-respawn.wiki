@@ -26,5 +26,8 @@ Important:
 	development and testing.
 
 
+## Externalizing Rez Packages
+TODO
+
 ## Externalizing .rezconfig
 TODO
