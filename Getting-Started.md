@@ -25,3 +25,18 @@ To do that, in the Shotgun website, navigate to the Software Entity page.
 All of the Respawn-Rez packages are tied to an engine (it's not a requirement, that's just how it is to start. See [Adding Custom Software](Adding-Software#Adding-Custom-Software) for more details on that). For example, to restrict the Shotgun Desktop to only display `Nuke` versions 10.5v8 and 11.2v3, Just type in `10.5v8,11.2v3` into the `Versions` column. Refresh Shotgun Desktop and the Respawn-Rez package versions for Nuke will not longer be displayed.
 
 ### Auto-Installation Behavior
+On top of coming with Rez packages, Respawn is also set to be "wide-open", by default. That means that if a user clicks a version of Maya in the Shotgun Desktop and Respawn detects that the user hasn't installed that Rez package yet, it will be automatically installed for the user. Respawn will even try to download packages that it's missing from the Internet, if needed.
+
+To disable this, open `{tk-config-default2-respawn}/.respawnrc` and add the following line:
+
+```yaml
+allow_auto_install: false
+```
+
+If you'd like to allow Respawn to auto-install but don't want it to use the Internet, add this line to `{tk-config-default2-respawn}/.respawnrc`:
+
+```yaml
+allow_internet_downloads: false
+```
+
+For more information on all of the `.respawnrc` options, check out [The .respawnrc reference](Configuring-Respawn#Configuring-.respawnrc).
