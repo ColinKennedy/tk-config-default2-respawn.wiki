@@ -30,13 +30,13 @@ On top of coming with Rez packages, Respawn is also set to be "wide-open", by de
 To disable this, open `{tk-config-default2-respawn}/.respawnrc` and add the following line:
 
 ```yaml
-allow_auto_install: false
+auto_installs: false
 ```
 
 If you'd like to allow Respawn to auto-install but don't want it to use the Internet, add this line to `{tk-config-default2-respawn}/.respawnrc`:
 
 ```yaml
-allow_internet_downloads: false
+internet_downloads: false
 ```
 
 For more information on all of the `.respawnrc` options, check out [the .respawnrc reference](Configuring-Respawn#Configuring-.respawnrc).
