@@ -4,7 +4,7 @@ and you want `my_tool` to become importable in Nuke. One easy way that you can d
 is to add the `~/my_modules` folder to the `nuke` Rez package's `PYTHONPATH`.
 
 ### Hard-Coding Directories
-Go to `{respawn_location}/rez_packages/nuke/11.2v3/package.py` and add
+Go to `{tk-config-default2-respawn}/rez_packages/nuke/11.2v3/package.py` and add
 ```python
 env.PYTHONPATH.append('~/my_modules')
 ```
@@ -42,7 +42,7 @@ In our previous example, pretend for a moment we wanted to make `my_tool.py`
 available to all of our Nuke Rez packages across all of supported OSes.
 To do this, open
 
-`{respawn_location}/vendors/rezzurect/adapters/nuke/nuke_setting.py`
+`{tk-config-default2-respawn}/vendors/rezzurect/adapters/nuke/nuke_setting.py`
 
 In there is a single class called "CommonNukeSettingAdapter". Add the same
 `env.PYTHONPATH.append` command from before inside of it.
@@ -88,7 +88,7 @@ For future reference, all Rez packages that share code will follow the same fold
 So if you're ever in-doubt about where to add aliases and environment
 variables, just look in:
 
-    `{respawn_location}/vendors/rezzurect/adapters/{package}/{package}_setting(_{OSTYPE}).py`
+    `{tk-config-default2-respawn}/vendors/rezzurect/adapters/{package}/{package}_setting(_{OSTYPE}).py`
 
 
 ### Referencing Code Within The Respawn Configuration

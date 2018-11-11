@@ -3,15 +3,15 @@ When you load Shotgun Desktop in Respawn for the first time, you'll notice that
 several software packages and versions are provided by default.
 
 Shotgun's default Pipeline Configuration, tk-config-default2, is written to
-search for installed software on the user's machine and show them 
-as available options. Respawn works the same way but, instead of searching for 
-installed software, Respawn searches for packages found in the 
-`{respawn_location}/rez_packages` folder. That way we know that anything the user 
+search for installed software on the user's machine and show them
+as available options. Respawn works the same way but, instead of searching for
+installed software, Respawn searches for packages found in the
+`{tk-config-default2-respawn}/rez_packages` folder. That way we know that anything the user
 clicks on will be controlled and managed by a Rez package, under the hood.
 
 Any folder that contains the following structure
 
-`{respawn_location}/rez_packages/{package_name}/{package_version}/package.py`
+`{tk-config-default2-respawn}/rez_packages/{package_name}/{package_version}/package.py`
 will be picked up as an available Rez package.
 
 
