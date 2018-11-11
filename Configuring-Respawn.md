@@ -42,9 +42,9 @@ Example syntax:
 
 ```yaml
 strategy_orders:
-	*: local,internet
-	maya: link
-	nuke: link
+    *: local,internet
+    maya: link
+    nuke: link
 ```
 
 This effectively means "all applications will try to build themselves to the
