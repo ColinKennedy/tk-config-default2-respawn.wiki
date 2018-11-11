@@ -5,7 +5,7 @@ so that you can better understand this page.
 
 Also, Respawn assumes basic administrator knowledge of [Shotgun](https://www.shotgunsoftware.com/).
 In particular, review Shotgun's [Cloud Configuration Webinar](https://www.youtube.com/watch?v=5nRZ5GgcOnk&list=PL9f6R0sm_zAzLLByryYL3bHcbHKMmS-9o&index=8)
-and review the "Software" Entity and how it works.
+and review the "Software" Entity and understand how it works.
 
 
 ## Initial Setup
@@ -20,8 +20,8 @@ Other sections will go over specifics on how to hook Respawn into your
 studio's existing tools. See [Adding Code](TODO URL HERE) 
 for advanced details on that.
 
-This section will go over how to create a staging area and a deployment area.
-The deployment area is the path where artists can find and use Rez packages
+This section will go over how to create a staging area and a release path.
+The release path is the path where artists can find and use Rez packages
 that are ready to hit production. The staging area is where a developer can
 make changes to their production tools without it affecting artists.
 
@@ -54,7 +54,7 @@ currently. This is normal. In the next few sections, we'll talk about how to con
 which Rez Packages and Software are shown to the user.
 
 
-### Setting A Deployment Area
+### Setting A Release Path Area
 Before we can deploy new Rez packages, we need to tell Respawn where to deploy those packages.
 
 When you're done writing a Rez package, you're probably going to want Rez to
