@@ -40,3 +40,6 @@ allow_internet_downloads: false
 ```
 
 For more information on all of the `.respawnrc` options, check out [the .respawnrc reference](Configuring-Respawn#Configuring-.respawnrc).
+
+## Next Steps
+Once you have your preferred line-up of Software and versions set up, you'll probably want to begin adding your own tools and deploying Rez packages. If so, continue onto: [Getting Started For Developers](Getting-Started-For-Developers).
