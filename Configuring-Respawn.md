@@ -1,4 +1,15 @@
 ## Environment Variables
+### RESPAWN_PYTHONPATH
+`RESPAWN_PYTHONPATH` is the most important environment variable in Respawn because it is responsible
+
+RESPAWN_REZ_PACKAGE_ROOT
+
+        'REZZURECT_LOG_PATH', os.path.join(tempfile.gettempdir(), '.rezzurect'))
+
+REZZURECT_STRATEGY_ORDER
+REZZURECT_STRATEGY_XXX_ORDER
+
+REZZURECT_CUSTOM_KEY_XXX
 
 
 ## Configuring .respawnrc
