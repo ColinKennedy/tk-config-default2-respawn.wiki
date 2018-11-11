@@ -12,7 +12,8 @@ env.PYTHONPATH.append('~/my_modules')
 to the `commands` function.
 
 If you're working locally, remove the your local `nuke` folder (usually `~/packages/nuke`)
-and then re-build the package. (Why `~/packages/nuke`? See [Local Package Installs](https://github.com/nerdvegas/rez/wiki/Building-Packages#local-package-installs))
+and then re-build the package. (Why `~/packages/nuke`? See 
+[Local Package Installs](https://github.com/nerdvegas/rez/wiki/Building-Packages#local-package-installs))
 
 Now just reload Nuke in Shotgun Desktop or from command-line and try to import `my_tool.py`
 in the Nuke script editor:
@@ -73,8 +74,9 @@ Note:
     can be a bit frustrating for developers. For temporary changes or development,
     it's a good idea to link to an external copy of Rezzurect. That way you can keep
     making changes to the external copy of Rezzurect without constantly deleting
-    installed packages. See [Externalizing Rezzurect](Externalizing-Respawn#Externalizing-Rezzurect)
-    for details.
+    installed packages. 
+
+See [Externalizing Rezzurect](Externalizing-Respawn#Externalizing-Rezzurect) for details.
 
 
 **Important:**
