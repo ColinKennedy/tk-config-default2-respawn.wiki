@@ -9,7 +9,8 @@ and review the "Software" Entity and understand how it works.
 
 
 ## Initial Setup
-This section and its sub-sections can be seen as a "Getting Started" guide.
+This section and its sub-sections can be seen as additional reading 
+from the [Getting Started](Getting-Started) guide.
 Information that provided here only needs to be configured one time.
 
 The most important thing to understand is that Respawn doesn't know about
@@ -96,6 +97,23 @@ Now that Respawn looks for packages in the same directory that you release them,
 any time you run `rez-release`, your studio's Respawn Configuration will
 will immediately pick up those changes and use them.
 
+## Working With Respawn From The Command Line
+Respawn sets various paths on-startup so that artists don't have to. But if you
+are a developer and you want to work with the Rez packages that Respawn ships with
+then you must add them, yourself.
+
+Add the following line to your shell so that you can run `rez-build`, 
+`rez-release`, etc on Respawn's Rez packages.
+
+Bash (`~/.bashrc`): 
+```bash
+export RESPAWN_PYTHONPATH={tk-config-default2-respawn}/vendors:{tk-config-default2-respawn}/vendors/rez-2.23.1-py2.7
+```
+
+Windows (In the [Environment Variables window or from a shell](https://superuser.com/a/949577)):
+```dos
+set RESPAWN_PYTHONPATH={tk-config-default2-respawn}/vendors;{tk-config-default2-respawn}/vendors/rez-2.23.1-py2.7
+```
 
 ## What's Next
 You may be wondering why Respawn has its own `.rezconfig` file. If so, head to
