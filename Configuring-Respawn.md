@@ -84,12 +84,15 @@ set REZ_CONFIG_FILE=C:\some\third\party\path\.rezconfig
 ```
 
 ### Respawn Environment Variables
-#### RESPAWN_PYTHONPATH
+#### RESPAWN_PYTHONPATH / REZZURECT_LOCATION
 `RESPAWN_PYTHONPATH` is the most important environment variable in Respawn
 because it is what lets Respawn's Rez packages see the `rezzurect` Python package.
 
-When you're working with Respawn directly with Shotgun, this environment
-variable is not needed but it is required for rez commands like `rez-build` and
+Likewise, `REZZURECT_LOCATION` needs to be set to the parent directory where
+the `rezzurect` package lives.
+
+When you're working with Respawn directly with Shotgun, these variables don't
+need to be set but it is required for rez commands like `rez-build` and
 `rez-release` to work on the command-line. If you are a developer and have not
 set up this variable, head to
 [Working With Respawn From The Command-Line](Getting-Started-For-Developers#Working-With-Respawn-From-The-Command-Line).

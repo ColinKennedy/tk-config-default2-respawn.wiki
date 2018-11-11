@@ -107,12 +107,14 @@ Add the following line to your shell so that you can run `rez-build`,
 
 Bash (`~/.bashrc`): 
 ```bash
-export RESPAWN_PYTHONPATH={tk-config-default2-respawn}/vendors:{tk-config-default2-respawn}/vendors/rez-2.23.1-py2.7
+export RESPAWN_PYTHONPATH={tk-config-default2-respawn}/vendors/rez-2.23.1-py2.7
+export REZZURECT_LOCATION={tk-config-default2-respawn}/vendors
 ```
 
 Windows (In the [Environment Variables window or from a shell](https://superuser.com/a/949577)):
 ```dos
-set RESPAWN_PYTHONPATH={tk-config-default2-respawn}/vendors;{tk-config-default2-respawn}/vendors/rez-2.23.1-py2.7
+set RESPAWN_PYTHONPATH={tk-config-default2-respawn}/vendors/rez-2.23.1-py2.7
+set REZZURECT_LOCATION={tk-config-default2-respawn}/vendors
 ```
 
 ## What's Next
