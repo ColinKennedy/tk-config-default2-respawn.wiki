@@ -26,7 +26,7 @@ It's recommended to turn this off unless your studio has open access to online.
 
 
 ### rezzurect_log_path
-_*Default*_: */tmp/.rezzurect*, *C:\TEMP\.rezzurect*, *C:\TMP\.rezzurect*
+_*Default*_: **/tmp/.rezzurect**, **C:\TEMP\.rezzurect**, **C:\TMP\.rezzurect**
 
 The directory where Rezzurect sends all of its logs.
 
@@ -79,7 +79,7 @@ Configuration's `rez_packages` folder.
 ### Rezzurect Environment Variables
 #### REZZURECT_LOG_PATH
 `REZZURECT_LOG_PATH`
-_*Default*_: _/tmp/.rezzurect_, _C:\TEMP\.rezzurect_, _C:\TMP\.rezzurect_
+_*Default*_: **/tmp/.rezzurect**, **C:\TEMP\.rezzurect**, **C:\TMP\.rezzurect**
 
 The directory where Rezzurect sends all of its logs.
 
