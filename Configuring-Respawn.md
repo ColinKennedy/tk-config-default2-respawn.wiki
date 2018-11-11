@@ -3,6 +3,10 @@ This is a collection of all of the settings that can be added to the
 `{tk-config-default2-respawn}/.respawnrc` file. They customize the behavior
 of Respawn and what is it allowed to do to a user's environment.
 
+A few variables in `.respawnrc` can also be set by environment variables.
+In every case, environment variables take priority, if found over their
+`.respawnrc` counterparts.
+
 
 ### auto_installs
 _*Default*_: **true**
@@ -32,6 +36,11 @@ The directory where Rezzurect sends all of its logs.
 
 You can also set this path using the
 [REZZURECT_LOG_PATH environment variable](#REZZURECT_LOG_PATH).
+
+
+### rez_package_root
+`rez_package_root` is an alternate location for rez_packages to be found by Respawn. 
+If no path is given then Respawn will look for the Configuration's rez_packages folder.
 
 
 ### strategy_orders
