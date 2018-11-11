@@ -73,10 +73,12 @@ settings into Shotgun Toolkit. You have the option to be able to set your own
 use because a change to the file at this location could cause Respawn to become
 unstable.
 
+Bash:
 ```bash
 export REZ_CONFIG_FILE=/some/third/party/path/.rezconfig
 ```
 
+Windows:
 ```dos
 set REZ_CONFIG_FILE=C:\some\third\party\path\.rezconfig
 ```
