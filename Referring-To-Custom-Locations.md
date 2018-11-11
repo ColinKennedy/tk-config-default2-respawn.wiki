@@ -73,7 +73,7 @@ Note:
     can be a bit frustrating for developers. For temporary changes or development,
     it's a good idea to link to an external copy of Rezzurect. That way you can keep
     making changes to the external copy of Rezzurect without constantly deleting
-    installed packages. See [Using A Shared Rezzurect Package](TODO URL Here)
+    installed packages. See [Externalizing Rezzurect](Externalizing-Respawn#Externalizing-Rezzurect)
     for details.
 
 
