@@ -21,10 +21,10 @@ in the Nuke script editor:
 import my_tool
 ```
 
-And actually all there is to it. The rest of this page will go over different
-strategies to make extending environment variables easier or better designed 
-but just know that, at its core, every strategy boils down to a good old 
-append-to-environment-variable like we did just now.
+And that actually is all there is to it. The rest of this page will go over 
+different strategies to make extending environment variables easier or 
+better designed but just know that, at its core, every strategy boils down
+to a good old append-to-env like we did just now.
 
 
 ### Adding To Multiple Package Versions At Once
