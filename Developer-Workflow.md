@@ -101,5 +101,5 @@ will immediately pick up those changes and use them.
 You may be wondering why Respawn has its own `.rezconfig` file. If so, head to
 [Customizing Deployment](Customizing-Deployment) to learn more.
 
-Finally, once you have written a package and want to to deploy it, head over to the
-[Releasing Packages](Releasing-Packages) page to learn how.
+Finally, once you have written a package and want to to deploy it, head over
+to the [Releasing Packages](Releasing-Packages) page to learn how.
