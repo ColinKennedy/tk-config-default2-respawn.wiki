@@ -79,7 +79,7 @@ Configuration's `rez_packages` folder.
 ### Rezzurect Environment Variables
 #### REZZURECT_LOG_PATH
 `REZZURECT_LOG_PATH`
-_*Default*_: */tmp/.rezzurect*, *C:\TEMP\.rezzurect*, *C:\TMP\.rezzurect*
+_*Default*_: _/tmp/.rezzurect_, _C:\TEMP\.rezzurect_, _C:\TMP\.rezzurect_
 
 The directory where Rezzurect sends all of its logs.
 
@@ -113,5 +113,3 @@ Examples:
 
 	This works because, when an environment variable is defined, only the
 	listed strategies will be used.
-
-
