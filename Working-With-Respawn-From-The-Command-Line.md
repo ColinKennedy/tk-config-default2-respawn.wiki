@@ -2,8 +2,14 @@ If you are using Respawn through Shotgun Desktop and you try to click on an App/
 
 If you're just using a Rez from shell (e.g. `rez-build`, `rez-release`, etc.) though, you must add a few paths to be able to work with the Rez packages that come with Respawn.
 
+Bash:
 ```bash
 export RESPAWN_PYTHONPATH={tk-config-default2-respawn}/vendors:{tk-config-default2-respawn}/vendors/rez-2.23.1-py2.7
+```
+
+Windows:
+```dos
+set RESPAWN_PYTHONPATH={tk-config-default2-respawn}/vendors;{tk-config-default2-respawn}/vendors/rez-2.23.1-py2.7
 ```
 
 Of course, `{tk-config-default2-respawn}` will depend on where you've cloned your Respawn Configuration. Replace it as-needed.
