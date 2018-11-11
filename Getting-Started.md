@@ -4,7 +4,7 @@ This guide will go over the first steps that any studio will likely have to do i
 - Clone this repository:
 
 ```
-git clone --recursive https://github.com/ColinKennedy/tk-config-default2-respawn.git ~/some/folder/tk-config-default2-respawn
+git clone --recursive https://github.com/ColinKennedy/tk-config-default2-respawn.git ~/configs/tk-config-default2-respawn
 ```
 
 - Log onto your Shotgun website and add a new Pipeline Configuration entry for your studio.
