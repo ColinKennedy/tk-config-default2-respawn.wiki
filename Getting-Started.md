@@ -39,4 +39,4 @@ If you'd like to allow Respawn to auto-install but don't want it to use the Inte
 allow_internet_downloads: false
 ```
 
-For more information on all of the `.respawnrc` options, check out [The .respawnrc reference](Configuring-Respawn#Configuring-.respawnrc).
+For more information on all of the `.respawnrc` options, check out [the .respawnrc reference](Configuring-Respawn#Configuring-.respawnrc).
