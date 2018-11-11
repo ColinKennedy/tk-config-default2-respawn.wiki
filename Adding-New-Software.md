@@ -186,6 +186,8 @@ If all that works, now just add it to Shotgun.
   for your OS. In my case, it is
   "Linux Path: /my/network/location/my_test_suite/bin/module_test"
 
+![software_rez_package_screenshot_cropped2](https://user-images.githubusercontent.com/10103049/48316411-4d151700-e5b1-11e8-85ba-1fa879b82ee2.jpg)
+
 
 Now just refresh your Shotgun Desktop and you should see your new Software
 listed. We can confirm things are working if you can click on the "Test
