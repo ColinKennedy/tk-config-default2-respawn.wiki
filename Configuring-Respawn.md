@@ -65,6 +65,22 @@ You can also set these values using the
 
 
 ## Environment Variables
+### Shared Rez Environment Variables
+#### REZ_CONFIG_FILE
+Respawn uses the `REZ_CONFIG_FILE` environment variable to add Configuration
+settings into Shotgun Toolkit. You have the option to be able to set your own
+`REZ_CONFIG_FILE` location for testing but it is not recommended for production
+use because a change to the file at this location could cause Respawn to become
+unstable.
+
+```bash
+export REZ_CONFIG_FILE=/some/third/party/path/.rezconfig
+```
+
+```dos
+set REZ_CONFIG_FILE=C:\some\third\party\path\.rezconfig
+```
+
 ### Respawn Environment Variables
 #### RESPAWN_PYTHONPATH
 `RESPAWN_PYTHONPATH` is the most important environment variable in Respawn
