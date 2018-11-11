@@ -14,4 +14,4 @@ set RESPAWN_PYTHONPATH={tk-config-default2-respawn}/vendors;{tk-config-default2-
 
 Of course, `{tk-config-default2-respawn}` will depend on where you've cloned your Respawn Configuration. Replace it as-needed.
 
-To check that this worked, go to `{tk-config-default2-respawn}/rez_packages/respawn_includes/1.0.0` and run `rez-build --install`. If this build succeeds then you are ready to use Rez + Respawn from your shell. You should be able to run `rez-release` as well, provided that you've [already set your release_packages_path](Developer Workflow#Setting-A-Release-Path-Area)
+To check that this worked, go to `{tk-config-default2-respawn}/rez_packages/respawn_includes/1.0.0` and run `rez-build --install`. If this build succeeds then you are ready to use Rez + Respawn from your shell. You should be able to run `rez-release` as well, provided that you've [already set your release_packages_path](Developer-Workflow#Setting-A-Release-Path-Area)
