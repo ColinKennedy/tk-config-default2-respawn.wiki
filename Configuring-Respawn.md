@@ -105,10 +105,9 @@ Configuration's `rez_packages` folder.
 
 ### Rezzurect Environment Variables
 #### REZZURECT_LOG_PATH
-`REZZURECT_LOG_PATH`
 _*Default*_: **/tmp/.rezzurect**, **C:\\TEMP\\.rezzurect**, **C:\\TMP\\.rezzurect**
 
-The directory where Rezzurect sends all of its logs.
+`REZZURECT_LOG_PATH`is the directory where Rezzurect sends all of its logs.
 
 
 #### REZZURECT_CUSTOM_KEY_XXX
