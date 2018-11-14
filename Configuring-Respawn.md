@@ -1,11 +1,16 @@
 ## Configuring .respawnrc
 This is a collection of all of the settings that can be added to the
-`{tk-config-default2-respawn}/.respawnrc` file. They customize the behavior
-of Respawn and what is it allowed to do to a user's environment.
+`.respawnrc` file. They customize the behavior of Respawn and what 
+it is allowed to do to a user's environment. Some variables typically
+found in a `.respawnrc` file can also be set by environment variables.
 
-A few variables in `.respawnrc` can also be set by environment variables.
-In every case, environment variables take priority, if found over their
-`.respawnrc` counterparts.
+This is the load order for each method.
+
+- `{tk-config-default2-respawn}/.respawnrc` file
+- `~/.respawnrc` file
+- Environment variables
+
+Later `.respawnrc` files and methods take priority over the previous ones.
 
 
 ### auto_installs
