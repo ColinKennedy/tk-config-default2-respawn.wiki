@@ -130,7 +130,7 @@ page explains how to use these custom keys, in detail.
 
 
 #### REZZURECT_STRATEGY_ORDER
-`REZZURECT_STRATEGY_ORDER` / `REZZURECT_STRATEGY_XXX_ORDER`
+`REZZURECT_STRATEGY_ORDER` / `REZZURECT_{XXX}_STRATEGY_ORDER`
 
 This environment variable controls the order that Rez packages are
 auto-installed. if [auto_installs](#auto_installs) is `false` then these two
