@@ -134,8 +134,8 @@ Configuration. The [Linking Code From Respawn](Referring-To-Custom-Locations#Lin
 page explains how to use these custom keys, in detail.
 
 
-#### REZZURECT_STRATEGY_ORDER
-`REZZURECT_STRATEGY_ORDER` / `REZZURECT_{XXX}_STRATEGY_ORDER`
+#### REZZURECT_STRATEGY_ORDERS
+`REZZURECT_STRATEGY_ORDERS` / `REZZURECT_{XXX}_STRATEGY_ORDERS`
 
 This environment variable controls the order that Rez packages are
 auto-installed. if [auto_installs](#auto_installs) is `false` then these two
@@ -143,11 +143,11 @@ environment variables do nothing.
 
 Examples:
 
-	REZZURECT_STRATEGY_ORDER = "link,local,internet" will try to find an
+	REZZURECT_STRATEGY_ORDERS = "link,local,internet" will try to find an
 	installed version of the Rez package in common installation directories
 	(e.g. "C:\Program Files") before trying to build the package, itself.
 
-	REZZURECT_STRATEGY_NUKE_ORDER = "link" will make it so that Nuke and only
+	REZZURECT_STRATEGY_NUKE_ORDERS = "link" will make it so that Nuke and only
 	Nuke must be installed on the user's machine.
 
 	This works because, when an environment variable is defined, only the
