@@ -111,6 +111,11 @@ Rez package definitions. If no path is given then Respawn will look for the
 Configuration's `rez_packages` folder.
 
 
+#### RESPAWN_AUTO_INSTALLS
+`RESPAWN_AUTO_INSTALLS`
+
+Same as [auto_installs](#auto_installs)
+
 ### Rezzurect Environment Variables
 #### REZZURECT_LOG_PATH
 _*Default*_: **/tmp/.rezzurect**, **C:\\TEMP\\.rezzurect**, **C:\\TMP\\.rezzurect**
