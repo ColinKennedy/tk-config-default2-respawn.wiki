@@ -8,5 +8,5 @@
 * [Configuring Respawn](Configuring-Respawn)
 * [Externalizing Respawn](Externalizing-Respawn)
 * [Referring To Custom Locations](Referring-To-Custom-Locations)
-* [Releasing Packages](Releasing Packages)
+* [Releasing Packages](Releasing-Packages)
 * [Understanding Respawn](Understanding-Respawn)
