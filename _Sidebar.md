@@ -1,12 +1,12 @@
 # Respawn
 ## Guides
 * [Home](Home)
-* [Getting Started][Getting-Started]
-* [Getting Started For Developers][Getting-Started-For-Developers]
+* [Getting Started](Getting-Started)
+* [Getting Started For Developers](Getting-Started-For-Developers)
 
 ## Developing
-* [Referring To Custom Locations]
-
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+* [Configuring Respawn](Configuring-Respawn)
+* [Externalizing Respawn](Externalizing-Respawn)
+* [Referring To Custom Locations](Referring-To-Custom-Locations)
+* [Releasing Packages](Releasing Packages)
+* [Understanding Respawn](Understanding-Respawn)
