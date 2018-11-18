@@ -9,13 +9,11 @@ Go to `{tk-config-default2-respawn}/rez_packages/nuke/11.2v3/package.py` and add
 env.PYTHONPATH.append('~/my_modules')
 ```
 
-to the `commands` function.
+to the `commands()` function.
 
-If you're working locally, remove the your local `nuke` folder (usually `~/packages/nuke`)
-and then re-build the package. (Why `~/packages/nuke`? See 
-[Local Package Installs](https://github.com/nerdvegas/rez/wiki/Building-Packages#local-package-installs))
-
-Now just reload Nuke in Shotgun Desktop or from command-line and try to import `my_tool.py`
+Now move/remove the installed `nuke` package folder (which will usually be 
+`~/packages/nuke`) and rebuild the nuke package. The next time you reload
+Shotgun Desktop and launch Nuke, you should now be able to import `my_tool.py`
 in the Nuke script editor:
 
 ```python
@@ -25,7 +23,12 @@ import my_tool
 And that actually is all there is to it. The rest of this page will go over 
 different strategies to make extending environment variables easier or 
 better designed but just know that, at its core, every strategy boils down
-to a good old append-to-env like we did just now.
+to just adding environment variables like we have done just now.
+
+If you have any issues getting the above to work, it's possible that you
+aren't sourcing the `nuke` package from `~/packages/nuke`. See 
+[Local Package Installs](https://github.com/nerdvegas/rez/wiki/Building-Packages#local-package-installs))
+for more details.
 
 
 ### Adding To Multiple Package Versions At Once
@@ -35,8 +38,8 @@ hand if you had, for example, 20 versions of different packages to update.
 There needs to be a simple way to share code across different Rez packages.
 Respawn comes with a Python package called "Rezzurect" which makes this easy.
 
-Rezzurect is a series of Python classes which are shared across Rez
-packages. It's a one-stop-shop that handles many things, including adding 
+Rezzurect is a series of Python classes and funtions which are shared across 
+Rez packages. It's a one-stop-shop that handles many things, including adding 
 environment variables and aliases.
 
 In our previous example, pretend for a moment we wanted to make `my_tool.py`
@@ -60,7 +63,7 @@ class CommonNukeSettingAdapter(common_setting.BaseAdapter):
         env.PYTHONPATH.append('~/my_modules')
 ```
 
-Now, delete your old installed `nuke` Rez package (the `~/packages/nuke` folder again), 
+Now, delete your old installed `nuke` Rez package again (the `~/packages/nuke` folder again), 
 refresh Shotgun Desktop, and load any version of Nuke, you can import your `my_tool.py`.
 
 Note:
@@ -97,7 +100,7 @@ variables, just look in:
 In Shotgun, Pipeline Configurations can be hosted on-disk or on a git server
 and cloned directly to the user's local machine.
 
-According to [Shotgun's Documentation](https://support.shotgunsoftware.com/hc/en-us/articles/115000067493-Integrations-Admin-Guide),
+According to [Shotgun's Documentation](https://support.shotgunsoftware.com/hc/en-us/articles/115000067493-Integrations-Admin-Guide), 
 if a Pipeline Configuration is cloned, it gets added to the user's local
 directory and given a name automatically.
 
@@ -109,7 +112,7 @@ Linux: ~/.shotgun/<site_name>
 ```
 
 Like the previous example, imagine if we wanted to add `my_tool.py` directly
-into the Respawn repo, and then add that path to PYTHONPATH.
+into the Respawn repository, and then add that path to PYTHONPATH.
 How would we do that? Pipeline Configurations can be installed basically
 anywhere so it would be difficult to know the path ahead of time.
 
@@ -308,7 +311,3 @@ Here is a flowchart to summarize the different options:
                                             |Use Configuration .respawnrc|
                                             +----------------------------+
 
-
-
-##### Advanced: Descriptors And Respawn Keys
-TODO : Need to write this
