@@ -2,7 +2,7 @@
 For anyone who is familiar with Rez and Shotgun, most of the information given
 here will be review. That said, one more guide can't hurt.
 
-All of the Rez packages that Respawn comes with are tied to a Shotung Engine.
+All of the Rez packages that Respawn comes with are tied to a Shotgun Engine.
 But what about custom tools that you might want to create? How can we offer
 those to artists? The answer is to use a Rez suite.
 
