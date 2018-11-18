@@ -11,6 +11,8 @@ This is the load order for each method.
 - Environment variables
 
 Later `.respawnrc` files and methods take priority over the previous ones.
+In other words, environment variables have the highest priority and 
+the `{tk-config-default2-respawn}/.respawnrc` file is the lowest priority.
 
 
 ### auto_installs
