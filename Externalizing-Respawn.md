@@ -27,7 +27,24 @@ Important:
 
 
 ## Externalizing Rez Packages
-TODO
+Respawn comes with its own Rez packages in the
+`{tk-config-default2-respawn}/rez_packages` folder. If you want Respawn to look
+for Rez packages in another location, you have a few options:
+
+- In `{tk-config-default2-respawn}/.respawnrc`, add a new key called
+  `rez_package_root` and point it any directory that you want.
+- If you don't want to modify an existing pipeline configuration and just want
+  to have the change apply to yourself, use `~/.respawnrc`, instead.
+- Alternatively, use the `export RESPAWN_REZ_PACKAGES_ROOT=/some/other/location`
+  environment variable.
+
 
 ## Externalizing .rezconfig
-TODO
+Respawn comes with a configuration file which it uses to define Rez-specific
+settings. It's located at `{tk-config-default2-respawn}/.rezconfig`. To define
+your own location, all you need to do is set the `REZ_CONFIG_FILE` environment
+variables as you normally would, like so:
+`export REZ_CONFIG_FILE=/some/other/location/.rezconfig`.
+
+All of the ways to load and override `.rezconfig` files is details [in Rez's
+"Configuring Rez" documentation](https://github.com/nerdvegas/rez/wiki/Configuring-Rez#overview)
