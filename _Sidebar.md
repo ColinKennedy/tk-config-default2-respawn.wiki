@@ -1,6 +1,6 @@
 # Respawn
 ## Guides
-* [Home][home]
+* [Home](Home)
 * [Getting Started][Getting-Started]
 * [Getting Started For Developers][Getting-Started-For-Developers]
 
